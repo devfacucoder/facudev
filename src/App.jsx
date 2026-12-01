@@ -27,6 +27,8 @@ function App() {
         <Start t={t} language={language} onLanguageChange={setLanguage} />
         <Proyects t={t} />
         <Contact t={t} />
+
+      
       </main>
     </div>
   );

@@ -38,6 +38,7 @@
     "title": "Projects",
     "subtitle": "Recent work",
     "repoCta": "View repo",
+    "liveCta": "Go to page",
     "imageAlt": "Preview of project",
     "technologiesTitle": "Technologies used",
     "items": [
@@ -71,6 +72,13 @@
           "Desktop interface"
         ],
         "technologies": ["Electron.js", "Node.js", "react.js", "tailwindcss"]
+      },
+      {
+        "index": "04",
+        "title": "ATS Emulator",
+        "description": "Web app to simulate ATS filters and compare your resume with a job posting.",
+        "features": ["Keyword search", "CV scoring"],
+        "technologies": ["React.js"]
       }
     ]
   },

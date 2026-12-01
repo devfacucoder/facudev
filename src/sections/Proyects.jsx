@@ -36,12 +36,13 @@ function Proyects({ t }) {
           {t.projects.subtitle}
         </p>
 
-        <ul className="mt-12 flex flex-col gap-6">
+        <ul className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-2">
           {t.projects.items.map((project, index) => (
             <li key={project.index}>
               <CardProyect
                 project={{ ...project, ...projectsData[index] }}
                 repoLabel={t.projects.repoCta}
+                liveLabel={t.projects.liveCta}
                 technologiesLabel={t.projects.technologiesTitle}
                 imageAlt={t.projects.imageAlt}
               />

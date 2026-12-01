@@ -1,10 +1,16 @@
-function CardProyect({ project, repoLabel, technologiesLabel, imageAlt }) {
-  const { index, title, description, features, technologies, image, repo } =
+function CardProyect({
+  project,
+  repoLabel,
+  liveLabel,
+  technologiesLabel,
+  imageAlt,
+}) {
+  const { index, title, description, features, technologies, image, repo, url } =
     project;
 
   return (
-    <article className="group relative isolate flex w-full flex-col border border-white/15 bg-black transition-colors hover:border-white/30 lg:flex-row">
-      <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-white/15 bg-neutral-950 lg:aspect-auto lg:w-2/5 lg:border-b-0 lg:border-r">
+    <article className="group relative isolate flex w-full flex-col border border-white/15 bg-black transition-colors hover:border-white/30">
+      <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-white/15 bg-neutral-950">
         <img
           src={image}
           alt={`${imageAlt} ${title}`}
@@ -20,7 +26,7 @@ function CardProyect({ project, repoLabel, technologiesLabel, imageAlt }) {
         </span>
       </div>
 
-      <div className="flex flex-1 flex-col gap-6 p-6 sm:p-8">
+      <div className="flex flex-1 flex-col gap-5 p-6">
         <div>
           <h3 className="kumar-one-outline-regular mt-4 text-2xl leading-none text-blue-500 sm:text-3xl">
             {title}
@@ -62,7 +68,7 @@ function CardProyect({ project, repoLabel, technologiesLabel, imageAlt }) {
           </ul>
         </div>
 
-        <div className="mt-auto">
+        <div className="mt-auto flex flex-wrap gap-3">
           <a
             href={repo}
             className="jetbrains-mono-uniquifier inline-flex items-center justify-center gap-3 border-2 border-red-500 bg-red-500 px-6 py-3 text-xs font-bold uppercase tracking-[0.2em] text-white transition-colors hover:bg-black hover:text-red-500 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-red-500"
@@ -70,6 +76,15 @@ function CardProyect({ project, repoLabel, technologiesLabel, imageAlt }) {
             {repoLabel}
             <span aria-hidden="true">→</span>
           </a>
+          {url && (
+            <a
+              href={url}
+              className="jetbrains-mono-uniquifier inline-flex items-center justify-center gap-3 border-2 border-blue-500 bg-blue-500 px-6 py-3 text-xs font-bold uppercase tracking-[0.2em] text-white transition-colors hover:bg-black hover:text-blue-500 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-500"
+            >
+              {liveLabel}
+              <span aria-hidden="true">→</span>
+            </a>
+          )}
         </div>
       </div>
     </article>
